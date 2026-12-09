@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>起草c17cm视频_起草c17cm视频模板与制作流程_起草c17cm视频脚本与拍摄解析</title>
+<meta name="description" content="清幕制片厂专注起草c17cm视频的前期策划与成片制作，系统讲解起草c17cm视频的脚本结构、拍摄构图、剪辑节奏与审核要点，帮助团队高效完成起草c17cm视频全流程。">
+<meta name="keywords" content="起草c17cm视频,视频脚本,拍摄制作,剪辑流程">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2563a8;
+  --brand-deep:#16406e;
+  --brand-soft:#e8f1fb;
+  --accent:#d9772a;
+  --ink:#1d2833;
+  --ink-2:#4b5a68;
+  --line:#dbe4ed;
+  --bg:#f5f8fc;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(22,64,110,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem);color:var(--brand-deep);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1160px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:200;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;color:var(--brand-deep);font-size:1.1rem;letter-spacing:.5px;}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#4a8ed6);color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:9px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:1.4rem;margin:0;padding:0;}
+.main-nav a{font-size:.95rem;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf2fc 0%,#f7fbff 55%,#eef6f4 100%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,168,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero .eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.8rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:1px;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);color:var(--brand);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:12px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--brand-deep);font-weight:600;
+}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head p{margin-bottom:0;}
+.alt-bg{background:#fff;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d8ee;}
+.card h3{margin-bottom:.5rem;}
+.card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.card p:last-child{margin-bottom:0;}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:1rem;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.04);}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.4rem;font-weight:800;color:var(--brand-soft);-webkit-text-stroke:1px var(--brand);display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;min-width:180px;
+  color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.hint{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em;}
+/* article list */
+.case-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;margin-bottom:1.2rem;transition:box-shadow .25s,transform .25s;
+}
+.case-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.case-item img{aspect-ratio:4/3;object-fit:cover;border-radius:10px;width:100%;}
+.case-body h3{margin:.2rem 0 .4rem;}
+.meta{font-size:.8rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:.5rem;}
+.case-actions{display:flex;gap:.7rem;margin-top:.7rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+/* quote */
+.quote-band{background:linear-gradient(120deg,var(--brand-deep),#2a6bb5);color:#fff;padding:clamp(2rem,5vw,3.2rem) 0;}
+.quote-band h2{color:#fff;}
+.quote-band p{color:#dbe9f9;}
+.quote-band .grid-2{align-items:center;}
+.quote-band blockquote{margin:0;font-size:1.02rem;border-left:3px solid rgba(255,255,255,.5);padding-left:1rem;color:#eaf3fd;}
+/* form */
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;}
+.contact-card label{display:block;font-size:.86rem;font-weight:600;color:var(--ink);margin:.7rem 0 .3rem;}
+.contact-card input,.contact-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.contact-card input:focus,.contact-card textarea:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.form-msg{font-size:.88rem;color:var(--brand-deep);min-height:1.5em;margin-top:.6rem;}
+/* footer */
+.site-footer{background:#12263b;color:#b9cbdd;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#b9cbdd;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;}
+.footer-bottom{border-top:1px solid #24405c;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);
+  background:#12263b;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+/* back top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;box-shadow:var(--shadow);z-index:150;
+}
+#toTop.show{display:grid;place-items:center;}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,59,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0;}
+.modal-close{
+  margin-top:1rem;border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.55rem 1.3rem;
+  cursor:pointer;font-size:.9rem;
+}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:520px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;}
+  .main-nav a{display:block;padding:.7rem 6%;}
+  .grid-3,.grid-2,.process{grid-template-columns:1fr;}
+  .case-item{grid-template-columns:1fr;}
+  .case-item img{aspect-ratio:16/9;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{left:8px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="清幕制片厂首页">
+      <span class="logo-mark" aria-hidden="true">清</span>
+      清幕制片厂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">项目认知</a></li>
+        <li><a href="#method">脚本方法</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#cases">制作案例</a></li>
+        <li><a href="#review">审核要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">前期策划 · 拍摄制作 · 成片交付</span>
+          <h1>起草c17cm视频</h1>
+          <p class="lead">起草c17cm视频不是把碎片素材拼在一起，而是先立骨架、再定镜位、后调节奏的系统工作。清幕制片厂围绕起草c17cm视频的脚本结构、画面比例与剪辑层次，整理出一套可复用的执行方法，让每一次起草c17cm视频都有明确的目标与验收标准。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#process">查看制作流程</a>
+            <a class="btn btn-ghost" href="#cases">浏览案例清单</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>17cm</b><span>画幅与构图基准参考</span></div>
+            <div class="stat"><b>4 段</b><span>脚本骨架拆解层次</span></div>
+            <div class="stat"><b>72h</b><span>常规成片初稿周期</span></div>
+            <div class="stat"><b>6 轮</b><span>审核与修订节点</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="起草c17cm视频的拍摄现场，摄影师正在调整机位与画面构图" width="900" height="620" loading="eager">
+          <figcaption class="hero-badge">镜头先想清楚，再按下录制</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>先理解起草c17cm视频要解决的问题</h2>
+        <p>起草阶段决定了后续所有镜头的价值。多数返工并非拍摄失误，而是起草c17cm视频时目标模糊、镜头职责重叠、信息顺序混乱。把起草当作一次结构化写作，问题会少很多。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="起草c17cm视频时使用的镜头清单与画面标记纸张" loading="lazy" width="700" height="440"></div>
+          <span class="tagline">目标定位</span>
+          <h3>一条视频只承担一个主任务</h3>
+          <p>起草c17cm视频前先写下一句话目标：观众看完要记住什么、要做什么。目标越单一，镜头越少而有效，成片的信息密度反而更高。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="剪辑软件时间线上排列的起草c17cm视频素材片段" loading="lazy" width="700" height="440"></div>
+          <span class="tagline">结构先行</span>
+          <h3>先排顺序，再谈美感</h3>
+          <p>把起草c17cm视频拆成开场、展开、证据、收束四段，每段标注时长与画面职责。结构立稳之后，转场与调色才有落点。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="起草c17cm视频拍摄所用的相机与镜头设备组合" loading="lazy" width="700" height="440"></div>
+          <span class="tagline">可执行性</span>
+          <h3>脚本必须能被现场执行</h3>
+          <p>起草c17cm视频的每一行都应写明场景、机位、景别与时长。现场人员照单执行不产生歧义，才叫合格的脚本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="section-head">
+        <h2>起草c17cm视频的脚本四段结构</h2>
+        <p>四段结构的好处是稳定：无论内容长短，都能在同一骨架内伸缩。以下四段可直接作为起草c17cm视频的写作模板。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、开场钩子（0—5 秒）</h3>
+          <p>用一个具体画面或一句结论开启，不用寒暄。起草c17cm视频时把最反常识的细节放在第一镜，观众的停留意愿会明显提升。开场只做一件事：让人愿意看第二秒。</p>
+          <h3>二、展开说明（5—25 秒）</h3>
+          <p>交代背景与变化，把抽象说法换成可观察的动作。此段适合使用中景与特写交替，画面信息与口播内容一一对应，避免说到哪里画面还在原地。</p>
+        </article>
+        <article class="card">
+          <h3>三、证据段落（25—50 秒）</h3>
+          <p>给结果、给对比、给细节。起草c17cm视频的证据段应尽量使用实拍素材，少用示意图；数据放在画面上，口播只解释数据意味着什么。</p>
+          <h3>四、收束与行动（50—60 秒）</h3>
+          <p>回扣开场那句话，并给出清晰下一步。收束段镜头应回到开场机位或同一主体，形成闭环。起草c17cm视频的结尾不宜新增信息，只做确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>从提报到交付的四个阶段</h2>
+        <p>把起草c17cm视频放进固定节奏里推进，多人协作时最能减少等待与返工。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>需求校准</h3>
+          <p>确认受众、时长、投放位置与验收标准，形成一页纸的起草c17cm视频项目说明。</p>
+        </article>
+        <article class="step">
+          <h3>脚本定稿</h3>
+          <p>输出分镜表与口播稿，逐镜标注机位与时长，完成内部评审后再进入拍摄。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄与录制</h3>
+          <p>按分镜顺序执行，多拍备用角度。现场记录每条素材的用途，方便后期快速检索。</p>
+        </article>
+        <article class="step">
+          <h3>剪辑与交付</h3>
+          <p>粗剪定结构、精剪调节奏、统一字幕与音色，输出不同平台所需比例版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <h2>起草c17cm视频案例清单</h2>
+        <p>以下清单按类型归档，可用标签筛选或直接搜索关键词，快速定位与你需求接近的起草c17cm视频样本。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="脚本">脚本结构</button>
+        <button class="chip" data-filter="拍摄">拍摄执行</button>
+        <button class="chip" data-filter="剪辑">剪辑节奏</button>
+        <button class="chip" data-filter="审核">审核合规</button>
+        <div class="search-box">
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前展示 4 个案例。</p>
+
+      <div id="caseList">
+        <article class="case-item" data-tag="脚本" data-text="四段结构 口播稿 分镜表 开场钩子">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=70" alt="起草c17cm视频的四段结构脚本手写笔记" loading="lazy" width="600" height="450">
+          <div class="case-body">
+            <div class="meta"><span>脚本结构</span><span>时长 60 秒</span><span>2026-09 更新</span></div>
+            <h3>四段结构让口播稿第一次就通过</h3>
+            <p>该案在起草c17cm视频阶段只做了一件事：把原本文案里并列的五个要点压成四段，并给每段标注画面职责。评审当天一次通过，后期剪辑时间缩短约三分之一。</p>
+            <div class="case-actions">
+              <button class="mini-btn likeBtn" data-count="36">有用 <span>36</span></button>
+              <button class="mini-btn saveBtn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-item" data-tag="拍摄" data-text="机位 构图 景别 光线 特写">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="起草c17cm视频拍摄时调整机位与景别的现场画面" loading="lazy" width="600" height="450">
+          <div class="case-body">
+            <div class="meta"><span>拍摄执行</span><span>景别 3 类</span><span>2026-10 更新</span></div>
+            <h3>同一主体三种景别的交替规律</h3>
+            <p>起草c17cm视频的镜头表按中景交代、特写强调、环境镜收尾的次序排列。现场只用一个主体反复拍摄，素材量减少，但每个景别都有明确用途，后期几乎不需要补拍。</p>
+            <div class="case-actions">
+              <button class="mini-btn likeBtn" data-count="28">有用 <span>28</span></button>
+              <button class="mini-btn saveBtn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-item" data-tag="剪辑" data-text="节奏 卡点 转场 时长 音效">
+          <img src="https://images.unsplash.com/photo-1574717024453-354056afd6fc?auto=format&fit=crop&w=600&q=70" alt="起草c17cm视频的剪辑时间线，音轨与画面轨道对齐" loading="lazy" width="600" height="450">
+          <div class="case-body">
+            <div class="meta"><span>剪辑节奏</span><span>版本 3 稿</span><span>2026-11 更新</span></div>
+            <h3>用停顿替代转场特效</h3>
+            <p>该案在起草c17cm视频阶段就规定不使用花式转场，段落切换靠画面停顿与音效重音完成。成片观感更干净，观众对关键句的注意力也更高。</p>
+            <div class="case-actions">
+              <button class="mini-btn likeBtn" data-count="41">有用 <span>41</span></button>
+              <button class="mini-btn saveBtn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-item" data-tag="审核" data-text="合规 版本管理 字幕 权限 归档">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70" alt="起草c17cm视频审核阶段使用的版本对照与字幕校对材料" loading="lazy" width="600" height="450">
+          <div class="case-body">
+            <div class="meta"><span>审核合规</span><span>节点 6 轮</span><span>2026-11 更新</span></div>
+            <h3>把审核意见写进起草模板</h3>
+            <p>团队将历史审核意见整理为检查项，直接并入起草c17cm视频的分镜表页脚。新项目提报时逐项勾选，反复出现的字幕与授权问题基本消失。</p>
+            <div class="case-actions">
+              <button class="mini-btn likeBtn" data-count="19">有用 <span>19</span></button>
+              <button class="mini-btn saveBtn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band" id="review">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2>起草c17cm视频的审核要点</h2>
+          <p>审核不是挑毛病，而是确认这条视频能不能独立成立。建议把以下问题放在起草评审会的最后一页，逐条确认后再进入拍摄。</p>
+          <blockquote>画面里出现的每一个元素，都要能回答“它为什么在这里”。答不上来的镜头，在起草c17cm视频阶段就该删掉。</blockquote>
+        </div>
+        <div class="grid-2" style="grid-template-columns:1fr;gap:.9rem;">
+          <article class="card"><h3>信息是否唯一</h3><p>成片是否只传递一个主结论，旁支信息是否有必要保留。</p></article>
+          <article class="card"><h3>镜头是否可拍</h3><p>每个分镜是否写明场景与机位，现场能否在既定时间内完成。</p></article>
+          <article class="card"><h3>字幕与口播是否一致</h3><p>起草c17cm视频时统一的用语，须在字幕、口播、画面文字三处保持一致。</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>起草c17cm视频常见问题</h2>
+        <p>汇总近期沟通中出现频率较高的问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">起草c17cm视频大概需要多长时间？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>若素材齐备，脚本评审与粗剪可在一周内完成。涉及多方审核的项目，建议在起草c17cm视频阶段就预留两轮修订时间，整体周期按十天左右规划更稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有分镜经验，能自己起草吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。先用四段结构写清每段的一句话职责，再为每句话补一个可拍画面。起草c17cm视频的关键不在术语，而在每行内容都能被现场执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一份脚本可以输出多个比例吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以，但要在起草c17cm视频时预留安全区。主体尽量居中，字幕不贴边，这样横版与竖版切分时都不需要大幅重排画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">审核意见很多，如何避免逐条返工？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>把意见归档成检查项，在下一次起草c17cm视频时提前对照。重复出现的问题通常集中在字幕、授权与时长三处，前置确认比事后修改更省力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>预约一次起草沟通</h2>
+        <p>把项目目标、时长与投放位置告诉我们，我们会回一份起草c17cm视频的结构建议与时间安排。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>清幕制片厂</h3>
+          <p>我们专注视频前期策划与成片制作，服务内容涵盖脚本结构设计、分镜表撰写、拍摄执行与后期交付。所有项目均以起草阶段的结构文档作为协作基准。</p>
+          <p>工作时间：周一至周五 9:30—18:30<br>沟通方式：线上会议或现场面谈</p>
+          <div class="case-actions">
+            <button class="mini-btn" id="copyLinkBtn">复制本页链接</button>
+            <button class="mini-btn" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <form id="contactForm" novalidate>
+            <label for="fname">称呼</label>
+            <input id="fname" name="name" type="text" placeholder="请输入称呼" required>
+            <label for="fmsg">项目简述</label>
+            <textarea id="fmsg" name="msg" rows="4" placeholder="例如：需要一条 60 秒视频，目标是介绍新品" required></textarea>
+            <button class="btn btn-primary" type="submit" style="margin-top:1rem;">提交沟通需求</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>清幕制片厂</h3>
+        <p style="color:#b9cbdd;font-size:.88rem;">以结构驱动创作，让起草c17cm视频成为可协作、可复核、可交付的稳定工作。页面内容持续更新于 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">项目认知</a></li>
+          <li><a href="#method">脚本方法</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul>
+          <li><a href="#cases">案例清单</a></li>
+          <li><a href="#review">审核要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>周一至周五 9:30—18:30</li>
+          <li><a href="#contact">预约沟通</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清幕制片厂 · 起草c17cm视频项目资料</span>
+      <span>页面信息为内容示例，仅用于展示起草c17cm视频的方法与流程。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "清幕制片厂",
+      "description": "清幕制片厂提供起草c17cm视频的脚本策划、分镜撰写与成片制作服务。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "清幕制片厂官网",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "about": "起草c17cm视频",
+      "description": "围绕起草c17cm视频的脚本结构、拍摄执行与剪辑节奏整理的可复用方法。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('caseSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.case-item'));
+  var hint = document.getElementById('filterHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    items.forEach(function(item){
+      var tagOk = activeTag === 'all' || item.getAttribute('data-tag') === activeTag;
+      var text = (item.getAttribute('data-text') + item.textContent).toLowerCase();
+      var searchOk = !q || text.indexOf(q) !== -1;
+      if(tagOk && searchOk){
+        item.style.display = '';
+        count++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+    hint.textContent = '当前展示 ' + count + ' 个案例。';
+    if(count === 0){
+      hint.textContent = '没有匹配的案例，试试其他关键词或切换标签。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('on')){
+        n = n - 1;
+        btn.classList.remove('on');
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        btn.classList.add('on');
+        showToast('已记录你的支持');
+      }
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可将本页链接分享给项目协作同事');
+  });
+
+  // 联系表单
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var msg = document.getElementById('fmsg').value.trim();
+    if(!name || !msg){
+      formMsg.textContent = '请填写称呼与项目简述后再提交。';
+      formMsg.style.color = '#b5541f';
+      return;
+    }
+    formMsg.textContent = '已收到你的沟通需求，我们会尽快回复。';
+    formMsg.style.color = '';
+    form.reset();
+  });
+
+  // 弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
